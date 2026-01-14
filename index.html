@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Muhammad Tio Nugroho</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --accent-color: #38bdf8;
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* Header Section */
+        header {
+            text-align: center;
+            padding: 60px 0;
+        }
+
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 3px solid var(--accent-color);
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            letter-spacing: -1px;
+        }
+
+        .badge {
+            background: rgba(56, 189, 248, 0.1);
+            color: var(--accent-color);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 10px;
+        }
+
+        /* Section Styling */
+        section {
+            margin-top: 60px;
+        }
+
+        h2 {
+            border-left: 4px solid var(--accent-color);
+            padding-left: 15px;
+            margin-bottom: 30px;
+            font-size: 1.8rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 25px;
+            border-radius: 12px;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card i {
+            font-size: 2rem;
+            color: var(--accent-color);
+            margin-bottom: 15px;
+        }
+
+        /* Certification List */
+        .cert-list {
+            list-style: none;
+        }
+
+        .cert-list li {
+            background: rgba(255,255,255,0.05);
+            margin-bottom: 10px;
+            padding: 15px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+        }
+
+        .cert-list li i {
+            margin-right: 15px;
+            color: #10b981;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 80px;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            border-top: 1px solid var(--card-bg);
+            padding-top: 20px;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            h1 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <img src="https://via.placeholder.com/150" alt="Muhammad Tio Nugroho" class="profile-img">
+        <h1>Muhammad Tio Nugroho</h1>
+        <p class="badge">Network Engineer Enthusiast | Kelas XI TJKT</p>
+        <p style="color: var(--text-secondary); margin-top: 15px;">Fokus pada infrastruktur jaringan, keamanan siber, dan perakitan sistem komputer.</p>
+    </header>
+
+    <section id="projects">
+        <h2>Keahlian & Projek</h2>
+        <div class="grid">
+            <div class="card">
+                <i class="fas fa-server"></i>
+                <h3>Perakitan PC</h3>
+                <p>Mampu melakukan pemilihan komponen, perakitan hardware, hingga troubleshooting sistem komputer secara mandiri.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-network-wired"></i>
+                <h3>Instalasi Jaringan</h3>
+                <p>Ahli dalam pengkabelan (crimping RJ45), konfigurasi switch, dan pengaturan topologi jaringan lokal.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-code"></i>
+                <h3>HTML Dasar</h3>
+                <p>Memahami struktur web statis untuk kebutuhan dokumentasi teknis dan interface dasar.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="certificates">
+        <h2>Sertifikasi</h2>
+        <ul class="cert-list">
+            <li>
+                <i class="fas fa-shield-alt"></i>
+                <div>
+                    <strong>Cyber Security Network Fundamental</strong>
+                    <br><small>Pemahaman dasar keamanan jaringan dan proteksi data.</small>
+                </div>
+            </li>
+            <li>
+                <i class="fas fa-graduation-cap"></i>
+                <div>
+                    <strong>Pelatihan Jurusan TJKT</strong>
+                    <br><small>Sertifikasi kompetensi internal dalam bidang teknik jaringan.</small>
+                </div>
+            </li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Muhammad Tio Nugroho. Dibuat dengan semangat TJKT.</p>
+    </footer>
+</div>
+
+</body>
+</html>
+
